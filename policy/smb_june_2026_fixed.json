@@ -1,0 +1,163 @@
+{
+  "_comment": "Pinned SMB June 2026 monthly compensation. Team target $260,000. Team achievement $188,899 (72.6%, rounded 73% in the roster screenshot) — above the 60% monthly floor, BUT Chitradip is NOT eligible for Q2 manager commission because the team met the 60% monthly floor in only 1 of 3 months (June only; April was 41.8%, May was 51.6%). NETd Tech Services Inc. — MS365 Tenant to Tenant + PS - FourQuest ($11,879, Kritika Gupta) was Closed Won but later cancelled, which reduced Kritika's June commission from $4,157.73 to $3,118.30; the $1,039.43 excess is adjusted from her July commission.",
+  "period_type": "monthly",
+  "year": 2026,
+  "month": 6,
+  "month_label": "June 2026",
+  "team_target_usd": 260000,
+  "team_achievement_usd": 188899,
+  "monthly_tiers": {
+    "min_achievement_pct_for_commission": 60,
+    "individual_tiers": [
+      { "min_pct": 0,   "max_pct": 60,   "commission_pct": 0 },
+      { "min_pct": 60,  "max_pct": 75,   "commission_pct": 2 },
+      { "min_pct": 76,  "max_pct": 99,   "commission_pct": 3 },
+      { "min_pct": 100, "max_pct": 125,  "commission_pct": 5 },
+      { "min_pct": 126, "max_pct": 150,  "commission_pct": 6 },
+      { "min_pct": 151, "max_pct": null, "commission_pct": 8 }
+    ],
+    "manager_tiers": [
+      { "min_pct": 60,  "max_pct": 80,   "commission_pct": 2 },
+      { "min_pct": 81,  "max_pct": 99,   "commission_pct": 3 },
+      { "min_pct": 100, "max_pct": null, "commission_pct": 4 }
+    ],
+    "manager_team_minimum_pct": 60,
+    "manage_deal_pct_am_only": 5
+  },
+  "reps": [
+    {
+      "name": "Vicky",
+      "target_usd": 50000,
+      "achievement_usd": 25410.80,
+      "payment_received_usd": 25410.80,
+      "note": "5 paid deals: Konovo $4,400 + Akira $6,791.60 + Central Builders $3,520 + TREW Marketing $3,640 + Thrive Capital $7,059.20 = $25,410.80. Attainment 50.8% (~51%) — below the 60% floor → NOT eligible for June commission."
+    },
+    {
+      "name": "Yogi",
+      "target_usd": 35000,
+      "achievement_usd": 47012.16,
+      "payment_received_usd": 18457.64,
+      "note": "7 deals closed. Booked $47,012.16 → 134% attainment → 6% slab (126-150% band). But commission is on PAYMENT RECEIVED ($18,457.64 = Reveal $1,800 + S2 Capital $3,528 + Construct Capital $2,796 + Entera Utility partial $10,333.64). 3 deals Not Paid (BTM Resources $5,798.88, levett.cloud $2,164, Threadfin $10,258) and Entera Utility ($20,667.28) is Partially Paid. Commission = $18,457.64 × 6% = $1,107.46."
+    },
+    {
+      "name": "Kritika",
+      "target_usd": 35000,
+      "achievement_usd": 51972,
+      "payment_received_usd": 51972,
+      "total_payout_override_usd": 3118.30,
+      "note": "6 paid deals: Morris Animal Foundation $2,819 + OE Wheel Works $2,516 + Veralto $5,032 + Ivy Technology $34,906 + Netkiller $2,520 + Resitek $4,179 = $51,972. Attainment 148.5% → 6% slab (126-150% band). Commission = $51,972 × 6% = $3,118.30. Originally included the NETd Tech Services FourQuest deal ($11,879) which was later cancelled — Kritika had been paid $4,157.73 for June, corrected to $3,118.30 after the cancellation; the $1,039.43 excess is deducted from her July commission."
+    },
+    {
+      "name": "Rutuja",
+      "target_usd": 25000,
+      "achievement_usd": 26141,
+      "payment_received_usd": 26141,
+      "note": "6 paid deals: Apex.AI $3,230 + Network Distributors $2,000 + cbdMD $5,520 + Thompson Solutions Group $3,919 + Clariness $8,972 + Trovata $2,500 = $26,141. Attainment 104.6% (~105%) → 5% slab (100-125% band). Commission = $26,141 × 5% = $1,307.05."
+    },
+    {
+      "name": "Aparajit Jha",
+      "target_usd": 25000,
+      "achievement_usd": 2125,
+      "payment_received_usd": 2125,
+      "left_org": true,
+      "note": "1 paid deal: Mile 13 - Slack to Google Chat $2,125. Attainment 8.5% — below the 60% floor → NOT eligible for June commission. Aparajit Jha (deactivated user)."
+    },
+    {
+      "name": "Sutheerth B P",
+      "target_usd": 25000,
+      "achievement_usd": 2858.40,
+      "payment_received_usd": 2858.40,
+      "note": "1 paid deal: Oak Electric - Slack to Teams $2,858.40 (25th June). Attainment 11.4% — below the 60% floor → NOT eligible for June commission."
+    },
+    {
+      "name": "Raunac John",
+      "target_usd": 0,
+      "achievement_usd": 2000,
+      "payment_received_usd": 2000,
+      "no_quota_note": "Raunac John doesn't have an assigned quota for June — his deal (A to B Communications - Dropbox to Google, $2,000, 29th June) still counts toward team total but he doesn't earn a personal commission for June without a quota.",
+      "note": "No quota assigned → no personal commission. Deal still contributes $2,000 to the SMB team total."
+    },
+    {
+      "name": "Divyansha",
+      "target_usd": 15000,
+      "achievement_usd": 0,
+      "payment_received_usd": 0,
+      "note": "No deals closed in June. 0% attainment → below the 60% floor → NOT eligible for commission."
+    },
+    {
+      "name": "Lennis Brown",
+      "target_usd": 50000,
+      "achievement_usd": 31380,
+      "payment_received_usd": 31380,
+      "left_org": true,
+      "note": "Lennis Brown (Deactivated User). 2 paid deals: Scinvestors.com $23,900 + University of Colorado Boulder $7,480 = $31,380. Deals count toward team total; no personal payout since he's deactivated."
+    }
+  ],
+
+  "paid_deals": [
+    { "deal_name": "A to B Communications - Dropbox to Google - New Deal", "deal_owner": "Raunac John", "amount_usd": 2000, "close_date": "2026-06-29", "payment_status": "Paid" },
+    { "deal_name": "Konovo - New Deal - Teams to Teams", "deal_owner": "Vicky Cariappa", "amount_usd": 4400, "close_date": "2026-06-30", "payment_status": "Paid" },
+    { "deal_name": "Oak Electric - Slack to Teams", "deal_owner": "Sutheerth B P", "amount_usd": 2858.40, "close_date": "2026-06-25", "payment_status": "Paid" },
+    { "deal_name": "Apex.AI - Box to SharePoint", "deal_owner": "Rutuja Kawade", "amount_usd": 3230, "close_date": "2026-06-26", "payment_status": "Paid" },
+    { "deal_name": "Akira - New Deal - Google Tenant to Tenant", "deal_owner": "Vicky Cariappa", "amount_usd": 6791.60, "close_date": "2026-06-30", "payment_status": "Paid" },
+    { "deal_name": "Mile 13 - Slack to Google Chat - New Deal", "deal_owner": "Aparajit Jha (Deactivated User)", "amount_usd": 2125, "close_date": "2026-06-26", "payment_status": "Paid" },
+    { "deal_name": "Morris Animal Foundation - Slack to Teams", "deal_owner": "Kritika Gupta", "amount_usd": 2819, "close_date": "2026-06-29", "payment_status": "Paid" },
+    { "deal_name": "Central Builders - New Deal - MS to MS - Email Migration", "deal_owner": "Vicky Cariappa", "amount_usd": 3520, "close_date": "2026-06-16", "payment_status": "Paid" },
+    { "deal_name": "OE Wheel Works - Slack to Teams", "deal_owner": "Kritika Gupta", "amount_usd": 2516, "close_date": "2026-06-11", "payment_status": "Paid" },
+    { "deal_name": "Network Distributors - Slack to MS Teams", "deal_owner": "Rutuja Kawade", "amount_usd": 2000, "close_date": "2026-06-17", "payment_status": "Paid" },
+    { "deal_name": "Veralto - Slack to Teams", "deal_owner": "Kritika Gupta", "amount_usd": 5032, "close_date": "2026-06-16", "payment_status": "Paid" },
+    { "deal_name": "cbdMD - Google Workspace to Google Workspace", "deal_owner": "Rutuja Kawade", "amount_usd": 5520, "close_date": "2026-06-15", "payment_status": "Paid" },
+    { "deal_name": "Thompson Solutions Group - Google Shared Drive to OneDrive", "deal_owner": "Rutuja Kawade", "amount_usd": 3919, "close_date": "2026-06-29", "payment_status": "Paid" },
+    { "deal_name": "Reveal Technology - Google tenant to tenant - email and content", "deal_owner": "Yogesh Vig", "amount_usd": 1800, "close_date": "2026-06-12", "payment_status": "Paid" },
+    { "deal_name": "TREW Marketing - New Deal - Dropbox to Google My Drive & Shared Drive", "deal_owner": "Vicky Cariappa", "amount_usd": 3640, "close_date": "2026-06-08", "payment_status": "Paid" },
+    { "deal_name": "Clariness - Slack to MS Teams", "deal_owner": "Rutuja Kawade", "amount_usd": 8972, "close_date": "2026-06-11", "payment_status": "Paid" },
+    { "deal_name": "Ivy Technology - MS365 Tenant to Tenant + PS", "deal_owner": "Kritika Gupta", "amount_usd": 34906, "close_date": "2026-06-25", "payment_status": "Paid" },
+    { "deal_name": "Scinvestors.com - Dropbox-to-Google Drive", "deal_owner": "Lennis Brown (Deactivated User)", "amount_usd": 23900, "close_date": "2026-06-15", "payment_status": "Paid" },
+    { "deal_name": "Trovata - MS Teams to MS Teams", "deal_owner": "Rutuja Kawade", "amount_usd": 2500, "close_date": "2026-06-16", "payment_status": "Paid" },
+    { "deal_name": "Netkiller - Slack to Google Chat", "deal_owner": "Kritika Gupta", "amount_usd": 2520, "close_date": "2026-06-08", "payment_status": "Paid" },
+    { "deal_name": "S2 Capital - Slack to Teams", "deal_owner": "Yogesh Vig", "amount_usd": 3528, "close_date": "2026-06-05", "payment_status": "Paid" },
+    { "deal_name": "Construct Capital - Box to Google", "deal_owner": "Yogesh Vig", "amount_usd": 2796, "close_date": "2026-06-01", "payment_status": "Paid" },
+    { "deal_name": "Entera Utility Contractors - Microsoft Tenant to Tenant (paid portion)", "deal_owner": "Yogesh Vig", "amount_usd": 10333.64, "close_date": "2026-06-17", "payment_status": "Partially Paid", "total_deal_value_usd": 20667.28, "is_partial": true },
+    { "deal_name": "Thrive Capital - New Deal - Dropbox to Google My Drive and Shared Drive", "deal_owner": "Vicky Cariappa", "amount_usd": 7059.20, "close_date": "2026-06-08", "payment_status": "Paid" },
+    { "deal_name": "Resitek (Partner Deal) - GWS to GWS - Email, Content", "deal_owner": "Kritika Gupta", "amount_usd": 4179, "close_date": "2026-06-23", "payment_status": "Paid" },
+    { "deal_name": "University of Colorado Boulder - Slack to Teams", "deal_owner": "Lennis Brown (Deactivated User)", "amount_usd": 7480, "close_date": "2026-06-15", "payment_status": "Paid" }
+  ],
+
+  "unpaid_deals_overrides": [
+    { "deal_name": "BTM Resources - Slack to Teams & GW To SharePoint", "deal_owner": "Yogesh Vig", "amount_usd": 5798.88, "close_date": "2026-06-22", "payment_status": "Not Paid", "reason": "Payment not received at the time of June commission calculation." },
+    { "deal_name": "levett.cloud - Slack to Chat and Dropbox to Google (Partner Deal)", "deal_owner": "Yogesh Vig", "amount_usd": 2164, "close_date": "2026-06-29", "payment_status": "Not Paid", "reason": "Payment not received at the time of June commission calculation." },
+    { "deal_name": "Threadfin (MSP) - Confluence to MS SPO", "deal_owner": "Yogesh Vig", "amount_usd": 10258, "close_date": "2026-06-26", "payment_status": "Not Paid", "reason": "Payment not received at the time of June commission calculation." },
+    { "deal_name": "Entera Utility Contractors - Microsoft Tenant to Tenant (unpaid remainder)", "deal_owner": "Yogesh Vig", "amount_usd": 10333.64, "close_date": "2026-06-17", "payment_status": "Partially Paid", "total_deal_value_usd": 20667.28, "is_partial_remainder": true, "reason": "Remaining 50% of the Entera Utility Contractors deal ($20,667.28 total) not yet received." },
+    { "deal_name": "NETd Tech Services Inc. - MS365 Tenant to Tenant + PS - FourQuest", "deal_owner": "Kritika Gupta", "amount_usd": 11879, "close_date": "2026-06-30", "payment_status": "Cancelled", "is_cancelled": true, "reason": "Deal was Closed Won in June and included in Kritika's original June commission ($4,157.73 at 6% × $69,284). Deal was subsequently cancelled; Kritika's corrected June commission is $3,118.30 (6% × $51,972). The $1,039.43 excess ($4,157.73 − $3,118.30) is adjusted from her July 2026 commission payout." }
+  ],
+
+  "deals_summary": {
+    "total_deals_closed": 29,
+    "deals_payment_received": 26,
+    "deals_payment_not_received": 3,
+    "deals_partially_paid": 1,
+    "deals_cancelled": 1,
+    "note": "29 effective SMB deals closed in June (post-cancellation): 26 with payment received (25 fully paid + 1 partially paid — Entera Utility Contractors $20,667.28 with $10,333.64 received), 3 not paid (BTM Resources $5,798.88, levett.cloud $2,164, Threadfin $10,258 — all Yogesh Vig's). 1 additional deal (NETd Tech Services, Kritika Gupta, $11,879) was Closed Won but subsequently cancelled — reducing Kritika's June commission from $4,157.73 to $3,118.30 (excess $1,039.43 adjusted from July)."
+  },
+
+  "commission": {
+    "exchange_rate_inr_per_usd": 86,
+    "eligibility_min_pct": 60,
+    "eligibility_text": "Monthly plan: a minimum of 60% achievement of the individual quota is required for commission. Below 60% → 0% slab. Managed-deal incentive (5%) applies only to the AM team.",
+    "reps": []
+  },
+
+  "manager_incentive": {
+    "manager_name": "Chitradip",
+    "team_label": "SMB",
+    "manager_team_minimum_pct": 60,
+    "rules_note": "Manager commission for Q2 FY2026 requires the SMB team to achieve ≥ 60% of the monthly target in at least TWO of the three Q2 months (April, May, June). April was 41.8% ($89,809.64 / $215,000), May was 51.6% ($110,974 / $215,000), June was 72.6% ($188,899 / $260,000). Only June (1 of 3) hit 60% → Chitradip is NOT eligible for Q2 manager commission.",
+    "team_target_usd": 260000,
+    "team_achievement_usd": 188899,
+    "team_achievement_pct": 73,
+    "team_payment_received_usd": 160345.04,
+    "manager_q1_amount_usd": 0,
+    "final_payout_usd": 0,
+    "calculation_note": "Chitradip is NOT eligible for commission because the SMB team did not achieve the minimum required monthly target attainment of 60% in at least 2 of 3 months of Q2 FY2026. April: 41.8% ❌, May: 51.6% ❌, June: 72.6% ✅ → only 1 of 3 → not eligible → base manager commission = $0 for June 2026."
+  }
+}

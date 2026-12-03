@@ -6530,6 +6530,7 @@ def render_pinned_chat_assistant(pinned: dict, session_prefix: str = "pinned") -
     _is_q1 = bool(quarter) and int(quarter) == 1
     _is_apr = bool(month) and int(month) == 4
     _is_may = bool(month) and int(month) == 5
+    _is_jun = bool(month) and int(month) == 6
     _is_monthly = bool(month)
 
     if team_short == "ENT":
@@ -6613,6 +6614,20 @@ def render_pinned_chat_assistant(pinned: dict, session_prefix: str = "pinned") -
                 "Who is Lennis Brown (Deactivated User) and how does his ICS Data deal factor into the team?",
                 "How many May SMB deals were closed, and which one wasn't paid (Protecht - Box to SharePoint)?",
                 f"Break down {period_lbl} SMB deals by owner (Kritika, Yogi, Rutuja, Vicky, Lennis).",
+                f"Summarize the SMB {period_lbl} commission in 3 bullets.",
+            ]
+        elif _is_jun:
+            suggested = [
+                f"What is the total SMB team payout for {period_lbl}, including Chitradip's manager incentive?",
+                "Why is Chitradip not eligible for June — explain the Q2 rule (60% in 2 of 3 months).",
+                "Explain Kritika's June commission — $3,118.30 corrected after NETd Tech Services cancellation (original was $4,157.73).",
+                "Explain Yogi's June commission — 7 deals ($47,012 booked, $18,458 received, 134% attainment, 6% slab = $1,107.46).",
+                "Explain Rutuja's June commission — 105% attainment, 5% slab = $1,307.05.",
+                "Why is Vicky NOT eligible for June (51% attainment of her $50K quota)?",
+                "Why are Aparajit Jha, Sutheerth B P, and Divyansha not eligible for June commission?",
+                "What is the NETd Tech Services cancellation, and how is the $1,039.43 excess being adjusted from July?",
+                f"Break down {period_lbl} SMB deals by owner (Vicky, Yogi, Kritika, Rutuja, Lennis, AJ, Sutheerth, Raunac, Divyansha).",
+                "How many June SMB deals were closed — paid, not paid, partially paid, cancelled?",
                 f"Summarize the SMB {period_lbl} commission in 3 bullets.",
             ]
         elif _is_q1:
